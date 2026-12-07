@@ -1,8 +1,8 @@
 Package: PUlasso
 Type: Package
 Title: High-Dimensional Variable Selection with Presence-Only Data
-Version: 3.2.6
-Date: 2026-2-11
+Version: 3.2.7
+Date: 2026-12-05
 Authors@R: c(person("Hyebin", "Song", role = c("aut", "cre"),
                      email = "hps5320@psu.edu"),
             person("Garvesh", "Raskutti", role="aut",email="raskutti@stat.wisc.edu"))
@@ -19,9 +19,9 @@ VignetteBuilder: knitr
 URL: https://arxiv.org/abs/1711.08129
 BugReports: https://github.com/hsong1/PUlasso/issues
 NeedsCompilation: yes
-Packaged: 2026-02-12 17:20:17 UTC; hps5320
+Packaged: 2026-12-07 03:04:28 UTC; hps5320
 Author: Hyebin Song [aut, cre],
   Garvesh Raskutti [aut]
 Maintainer: Hyebin Song <hps5320@psu.edu>
 Repository: CRAN
-Date/Publication: 2026-02-13 09:40:19 UTC
+Date/Publication: 2026-12-07 04:00:02 UTC

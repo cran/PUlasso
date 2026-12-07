@@ -1,11 +1,11 @@
-543fdc4d39db1d11e8c5e4f5c87a56cc *DESCRIPTION
+ac8872eaa8f2d774d9e4ca35554355c5 *DESCRIPTION
 f095082ad5463107e8015a6f9c353cf8 *NAMESPACE
 de0877ce39643720d93ff676647c0303 *R/PUlasso.R
 16c37cb7302256976ba3e9c012557e21 *R/RcppExports.R
 63052fd533e4c7388f9791c3b428dd3b *R/coef.R
-f681542a01727122e9c94d89a49c7b5b *R/cv.grpPUlasso.R
+5427c0f4d77beed78a6497c80c4b5710 *R/cv.grpPUlasso.R
 712f25715d9e5b018a7315b56a8e9957 *R/deviances.R
-fb3ddd621a1c9a005a9bd4c59536f600 *R/grpPUlasso.R
+5ce153bcaf9cafb29aeba3f3a016bc10 *R/grpPUlasso.R
 7542b4e70ca381e71519841a6fb3d821 *R/plot.R
 fe001e549ec0d6f3a2f80e7389d08281 *R/predict.R
 1d57eadbc04a50aed1d886412890dcb8 *R/print.R
@@ -17,8 +17,8 @@ fe001e549ec0d6f3a2f80e7389d08281 *R/predict.R
 8ba10934e9b343f9e9602b55f4a8b0ce *data/simulPU.rda
 5f84e89c478cf404b1b9c101da42c96c *inst/doc/PUlasso-vignette.R
 4f8d59a879a20f0ca950b4a111923102 *inst/doc/PUlasso-vignette.Rmd
-bf4dbbaf075508ffab54244fee6f4e28 *inst/doc/PUlasso-vignette.html
-3aebef0ebc41edf525e12634461d5ea3 *man/PUlasso-package.Rd
+7bee9cdcdeaa18f6db9fb7d184278524 *inst/doc/PUlasso-vignette.html
+2470f61bce734b2e534ab48dd7bd66fe *man/PUlasso-package.Rd
 dd37f72b2bebe5dd685cf168136fc55d *man/cv.grpPUlasso.Rd
 081af39d4696a2e7bebc9e5c842704b5 *man/deviances.Rd
 d5f2c18023d29ac833a4241a1204bd88 *man/grpPUlasso.Rd
@@ -32,7 +32,7 @@ a3a17b938aec951074dc9706ebd883db *src/RcppExports.cpp
 4c07e85a07cb92cf114056f519b079bf *src/gd.cpp
 4ce9411fc04d0dc8cb50adb06b93a09a *src/groupLasso.cpp
 33dbdefa70b396bab5acb06cd4744ee3 *src/groupLasso.h
-9d54f22d662eb5d3f92dbb018d99ebde *src/pgGroupLasso.cpp
+fb39b95304efddfc1442ada75f93cdf8 *src/pgGroupLasso.cpp
 0605ede37c4bbb67344d00a97afd24e2 *src/pgGroupLasso.h
 d587cdae3f9a21d2e70c55b826a18610 *src/pgLUfit.cpp
 3a29a8f54d9a2eddf56f914edc6bafd4 *src/pgLUfit.h
@@ -42,5 +42,6 @@ d587cdae3f9a21d2e70c55b826a18610 *src/pgLUfit.cpp
 40ca8d8b29ec751a5029bde74517371c *src/svrg.cpp
 8953c791254751fdf411c8e9f08095b5 *tests/testthat.R
 99ad7c71cfa85b9d1d99ba5766d380af *tests/testthat/sysdata.rda
+d66bff471d3092074d835af6d56fdca8 *tests/testthat/test-sparse-gradient.R
 8caaf571cd9a96ab18b9b90a4ca30699 *tests/testthat/test.R
 4f8d59a879a20f0ca950b4a111923102 *vignettes/PUlasso-vignette.Rmd
